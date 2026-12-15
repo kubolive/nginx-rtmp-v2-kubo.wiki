@@ -1,6 +1,7 @@
 ### Kubo NGINX-RTMP v2 Wiki
 - [[Home]]
 - [[Installation]]
+- [[Directives & Migration|Directives]]
 - [[Protocols & Playback|Protocols-and-Playback]]
 - [[Relay (Pull & Push)|Relay-Pull-Push]]
 - [[DRM & Play Token|DRM-and-Play-Token]]
