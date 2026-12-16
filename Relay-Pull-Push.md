@@ -1,6 +1,8 @@
 # Relay (RTMP Pull & Push)
 
-**nginx-rtmp-v2-kubo** includes a pure-Rust RTMP relay engine (no external `ffmpeg` process required), configurable via the Web Panel (**Relay (Pull / Push)** tab) or `/api/v1/relay/config`, and persisted to `<data_dir>/relay_config.json`.
+**nginx-rtmp-v2-kubo** includes a pure-Rust RTMP & **RTMPS (TLS)** relay engine (no external `ffmpeg` process required), configurable via the Web Panel (**Relay (Pull / Push)** tab) or `/api/v1/relay/config`, and persisted to `<data_dir>/relay_config.json`.
+
+- **`rtmp://` vs `rtmps://`:** Automatically detected from the URL prefix (`rtmp://` defaults to port `1935`; `rtmps://` uses `tokio-rustls` + `webpki-roots` and defaults to port `443` — works directly with Facebook Live `rtmps://live-api-s.facebook.com:443/rtmp/...`).
 
 ## 1. RTMP Pull (Remote Ingest)
 Pulls a remote `rtmp://host[:port]/app/stream` source into a local `/<app>/<stream>` pipeline so it can be served via HTTP-FLV, HLS, LL-HLS, DASH, and recorded to DVR.
