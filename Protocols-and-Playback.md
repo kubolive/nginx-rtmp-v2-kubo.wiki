@@ -41,4 +41,4 @@ ffmpeg -re -i input.mp4 -c copy -f flv rtmp://127.0.0.1:1935/live/vtv1hd
 | **MPEG-DASH** | `http://<host>:<web_port>/<app>/<stream>/manifest.mpd` | `SegmentTimeline` + optional `ClearKey` (`cenc`) |
 | **ABR Master** | `http://<host>:<web_port>/<app>/<base>/master.m3u8` | Auto-groups `_1080p`, `_720p`, `_480p`, `_360p`, `_hd`, `_sd`, `_high`, `_low`, etc., with live FPS/bitrate/resolution |
 | **DVR VOD Range** | `http://<host>:<web_port>/dvr/<app>/<stream>/index_<start>_<stop>.m3u8` | Instant HLS VOD synthesized from MKV+IDX archive |
-| **DVR Timeshift** | `http://<host>:<web_port>/dvr/<app>/<stream>/timeshift_<offset>.m3u8` | Live sliding window shifted back by `<offset>` seconds |
+| **DVR Timeshift** | `http://<host>:<web_port>/timeshift/<app>/<stream>/index_<offset_sec>.m3u8` | Live sliding window shifted back by `<offset_sec>` seconds (e.g. `index_60.m3u8`) |
