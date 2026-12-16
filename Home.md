@@ -1,6 +1,6 @@
 # nginx-rtmp-v2-kubo (ngx-rtmp-rs)
 
-**nginx-rtmp-v2-kubo** is a pure-Rust, multi-protocol live streaming media server & NGINX native module (`AGPL-3.0`, Copyright © 2026 Kubo Network).
+**nginx-rtmp-v2-kubo** is a pure-Rust, multi-protocol live streaming media server & NGINX native module (`MPL-2.0`, Copyright © 2026 Kubo Network).
 
 ## Architecture Overview
 
